@@ -29,7 +29,7 @@ Identify a growth opportunity for an online programming school by connecting CRM
 
 ## Project presentation / Презентация проекта
 
-**[Open the full project presentation (PDF) / Открыть полную презентацию проекта (PDF)](CRM_product_analytics_updated.pdf)**
+**[Open the full project presentation (PDF) / Открыть полную презентацию проекта (PDF)](CRM_product_analytics.pdf)**
 
 16 slides covering CRM analysis, marketing and sales performance, product unit economics, growth opportunities and A/B test planning.
 
@@ -43,6 +43,8 @@ Four preparation notebooks clean Deals, Calls, Contacts and Spend. Two analysis 
 Source and processed datasets are private and **not distributed**. Full reproduction requires authorized access to the four original Excel files, placed in `data/raw/` under their original names: `Deals (Done).xlsx`, `Calls (Done).xlsx`, `Contacts (Done).xlsx`, `Spend (Done).xlsx`.
 
 From the repository root, install dependencies (`python -m pip install -r requirements.txt`), open JupyterLab (`python -m jupyter lab`, install `jupyterlab` separately if needed), run preparation notebooks 1–4, then `02_crm_data_analytics.ipynb` and `03_crm_product_analytics.ipynb`. Run `python tests/check_deals.py` and the analogous calls, contacts and spend checks after preparation. These checks require the private processed data. Notebook outputs are intentionally cleared.
+
+Учебный аналитический проект. / Educational analytics project. Results are modeled estimates and scenarios, not verified implementation outcomes.
 
 ## Русская версия
 
@@ -59,8 +61,17 @@ From the repository root, install dependencies (`python -m pip install -r requir
 - Относительный рост C1 на 1% даёт в модели около €33,5 тыс. дополнительного CM. AOV и APC дают такой же эффект; C1 выбрана для работы с существующей аудиторией.
 - Двухнедельной выборки недостаточно для проверки умеренного прироста конверсии.
 
+### Инструменты и материалы
+Python, pandas, NumPy, Matplotlib, Seaborn, Jupyter, Excel.
+
+Organic и Webinar: конверсия 9,48% и 8,52% соответственно; Facebook Ads и Google Ads формируют значительный расчётный доход. Выборка времени закрытия — 512 сделок; рекомендуется продолжать сопровождение клиентов с длительным циклом сделки. Digital Marketing: расчётный доход около €2,15 млн. В сценарии роста C1 остальные параметры неизменны. Двухнедельный эксперимент предполагает 359 контактов на группу; для умеренного эффекта необходимо увеличить набор участников или длительность.
+
+[Презентация PDF](CRM_product_analytics.pdf) · [Графики](figures/) · [Проверка](docs/verification.md)
+
 ### Воспроизведение
 Исходные и обработанные датасеты не публикуются. При наличии разрешённого доступа разместите четыре исходных Excel-файла в `data/raw/`, установите зависимости и последовательно выполните ноутбуки подготовки 1–4, затем CRM и продуктовую аналитику. См. [методологию](docs/methodology.md) и [описание данных](docs/data_dictionary.md).
+
+Четыре ноутбука подготовки очищают Deals, Calls, Contacts и Spend; два аналитических ноутбука реализуют отдельные модели CRM и продукта. В `src/` находятся вспомогательные функции загрузки, подготовки и визуализации, в `tests/` — проверки датасетов. Исходные файлы: `Deals (Done).xlsx`, `Calls (Done).xlsx`, `Contacts (Done).xlsx`, `Spend (Done).xlsx`. Из корня репозитория выполните `python -m pip install -r requirements.txt`, затем `python -m jupyter lab` (при необходимости отдельно установите `jupyterlab`). После подготовки запустите `02_crm_data_analytics.ipynb`, `03_crm_product_analytics.ipynb` и проверки `python tests/check_deals.py` и аналогичные для calls, contacts, spend. Проверки требуют закрытых обработанных данных. Выводы ячеек намеренно очищены.
 
 Учебный аналитический проект. Результаты являются расчётными оценками и сценариями, а не подтверждённым эффектом внедрения.
 
