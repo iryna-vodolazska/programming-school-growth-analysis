@@ -35,6 +35,12 @@ Identify a growth opportunity for an online programming school by connecting CRM
 
 16 слайдов: CRM-анализ, эффективность маркетинга и продаж, юнит-экономика, точки роста и планирование A/B-тестирования.
 
+**[Download the presentation / Скачать презентацию (PDF)](https://github.com/iryna-vodolazska/programming-school-growth-analysis/raw/refs/heads/main/CRM_product_analytics.pdf)**
+
+**Note:** For full hyperlink functionality, download the PDF and open it in a PDF reader. Metric definitions and calculation formulas are also available separately: [Metrics glossary](https://school-metrics-glossary-20261203.ovalholly17.chatgpt.site).
+
+**Примечание:** Для использования активных гиперссылок скачайте презентацию и откройте её в программе просмотра PDF. Расшифровка метрик, определения и формулы расчёта также доступны по отдельной ссылке: [Расшифровка метрик онлайн-школы](https://school-metrics-glossary-20261203.ovalholly17.chatgpt.site).
+
 [Individual charts / Отдельные графики в полном размере](figures/)
 
 ## Repository and execution
